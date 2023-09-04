@@ -1,4 +1,6 @@
-These tests are intended to be run on cloud-based device testing facilities (e.g. Firebase, Saucelabs, etc) on a wide variety of hardware. These testing services provide access to a wide range of hardware, however the tests run on a single device (so we can test various WiFi capabilities on a variety of hardware but cannot do an end-to-end test connecting to another device).
+These tests are intended to be run on cloud-based device testing facilities (e.g. Firebase, Saucelabs, etc) on a wide variety of hardware. Note: these services are only being used for testing purposes. Meshrabiya itself does not have and will not have any proprietary dependencies.
+
+These testing services provide access to a wide range of hardware, however the tests run on a single device (so we can test various WiFi capabilities on a variety of hardware but cannot do an end-to-end test connecting to another device).
 
 * Has 5Ghz support
 * Has simultaneous AP-Station support
